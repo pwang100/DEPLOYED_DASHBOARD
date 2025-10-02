@@ -8,6 +8,7 @@ theme: superhero
 ```{python}
 import plotly.express as px
 p = px.line(y=[1, 2, 3])
+
 ```
 
 # Layout
